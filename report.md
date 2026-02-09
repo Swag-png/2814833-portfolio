@@ -1,0 +1,1 @@
+Html is used to describe the structure of a website. We use CSS to add more aestethic details like colours and fonts on webistes. Lastly Github stores your code but Git lets you manage the code.
